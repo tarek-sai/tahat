@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant & Spa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #111827, #1f2937);
+      color: white;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      padding: 30px;
+      height: 100vh;
+      box-sizing: border-box;
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+    h1, h2 {
+      margin-top: 0;
+      color: #fbbf24;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      font-size: 1.2rem;
+    }
+    .price {
+      font-weight: bold;
+      color: #34d399;
+    }
+    .sidebar section {
+      margin-bottom: 25px;
+    }
+    .availability {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #60a5fa;
+    }
+    .promo {
+      background: #f59e0b;
+      color: black;
+      text-align: center;
+      padding: 15px;
+      border-radius: 15px;
+      font-weight: bold;
+      font-size: 1.3rem;
+    }
+    .footer {
+      position: absolute;
+      bottom: 15px;
+      right: 30px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>🍽️ Menu Restaurant</h1>
+      <div class="menu-item"><span>Petit Déjeuner Buffet</span><span class="price">1500 DA</span></div>
+      <div class="menu-item"><span>Déjeuner du Jour</span><span class="price">2500 DA</span></div>
+      <div class="menu-item"><span>Dîner Gourmet</span><span class="price">3500 DA</span></div>
+      <div class="menu-item"><span>Pizza Maison</span><span class="price">1800 DA</span></div>
+      <div class="menu-item"><span>Dessert Premium</span><span class="price">900 DA</span></div>
+
+      <h2 style="margin-top:30px;">💆 Tarifs Spa</h2>
+      <div class="menu-item"><span>Massage Relaxant</span><span class="price">4000 DA</span></div>
+      <div class="menu-item"><span>Hammam</span><span class="price">2500 DA</span></div>
+      <div class="menu-item"><span>Soin Visage</span><span class="price">3500 DA</span></div>
+    </div>
+
+    <div class="sidebar">
+      <div class="card">
+        <section>
+          <h2>🕒 Horaires</h2>
+          <p>Petit déjeuner: 06h30 - 10h00</p>
+          <p>Déjeuner: 12h00 - 15h00</p>
+          <p>Dîner: 19h00 - 23h00</p>
+          <p>Spa: 09h00 - 22h00</p>
+        </section>
+      </div>
+
+      <div class="card">
+        <section>
+          <h2>📅 Disponibilité Spa</h2>
+          <p class="availability">Disponible Aujourd’hui</p>
+        </section>
+      </div>
+
+      <div class="promo">
+        Offre spéciale : -20% sur Massage Duo
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Hôtel & Spa | Mise à jour automatique via Screenly
+  </div>
+</body>
+</html>
